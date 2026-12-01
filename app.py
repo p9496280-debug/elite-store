@@ -3143,5 +3143,5 @@ def not_found(_):
     return page("الصفحة غير موجودة", '<section class="formcard"><h1>الصفحة مش موجودة</h1><p>الرابط اللي فتحته غير صحيح.</p><a class="btn primary" href="/">العودة للرئيسية</a></section>'), 404
 
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", "5000"))
+    port = int(os.environ.get("SERVER_PORT", "6468"))
     app.run(host="0.0.0.0", port=port, debug=False)
