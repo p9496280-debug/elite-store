@@ -13,7 +13,9 @@ from werkzeug.utils import secure_filename
 from functools import wraps
 from flask import Flask, render_template_string, request, redirect, url_for, session, flash, abort, send_from_directory, make_response, jsonify
 from werkzeug.security import generate_password_hash, check_password_hash
+from dotenv import load_dotenv
 
+load_dotenv()
 # =========================================================
 # MIDO NOVA 1.2.0 | Sky Blue, White & Champagne Gold UI
 # Run: python app.py
